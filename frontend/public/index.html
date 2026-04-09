@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GST Billing System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      body { font-family: 'Outfit', sans-serif; background: #F0F2F5; color: #1a1a2e; }
+      :root {
+        --primary: #1e3a5f;
+        --primary-light: #2d5f9e;
+        --accent: #f59e0b;
+        --accent2: #10b981;
+        --danger: #ef4444;
+        --bg: #F0F2F5;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --text: #1e293b;
+        --text2: #64748b;
+        --sidebar-w: 240px;
+      }
+      #root { min-height: 100vh; }
+      @media print {
+        body { background: white !important; }
+        .no-print { display: none !important; }
+        .print-only { display: block !important; }
+      }
+      .print-only { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
